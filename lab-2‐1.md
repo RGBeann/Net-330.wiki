@@ -39,7 +39,7 @@ The largest networks were assigned first so that the available address space was
 
 The main VLANs configured in Packet Tracer were:
 
-```cisco
+``` cisco
 vlan 100
  name FacStaff
 
